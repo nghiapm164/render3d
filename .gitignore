@@ -1,0 +1,20 @@
+# Môi trường Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Sản phẩm build (scripts/build.ps1)
+build/
+dist/
+
+# Công cụ COLMAP/OpenMVS tải về (render3d-cli tools install) — vài trăm MB
+tools/
+
+# Tệp tạm của hệ điều hành / trình soạn thảo
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,5 @@
+-r requirements.txt
+# Kiểm thử và đóng gói
+pytest==9.2.0
+trimesh==5.2.6
+pyinstaller

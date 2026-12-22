@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "render3d"
+version = "1.0.0"
+description = "Render3D – dựng mô hình 3D có texture từ ảnh chụp hiện vật (COLMAP + OpenMVS)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6_Essentials>=6.7",
+    "numpy>=1.26",
+    "pillow>=10",
+    "pillow_heif>=0.16",
+    "onnxruntime>=1.17",
+    "psutil>=5.9",
+    "py7zr>=0.21",
+    "truststore>=0.10",
+    "certifi",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "trimesh>=4", "pyinstaller>=6"]
+
+[project.scripts]
+render3d-cli = "render3d.cli:main"
+
+[project.gui-scripts]
+render3d = "render3d.gui.app:main"
+
+[tool.setuptools.packages.find]
+include = ["render3d*"]
+
+[tool.setuptools.package-data]
+render3d = ["resources/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
+markers = [
+    "real_tools: chạy COLMAP/OpenMVS thật (đặt RENDER3D_REAL_TOOLS=1)",
+]

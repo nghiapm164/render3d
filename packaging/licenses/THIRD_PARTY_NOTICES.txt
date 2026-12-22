@@ -1,0 +1,37 @@
+Render3D - third-party components / Thanh phan ma nguon mo
+==========================================================
+
+Render3D runs the following programs as separate processes (they are not linked into Render3D).
+They are downloaded from their official GitHub releases (Tools window or "render3d-cli tools install")
+or copied into the "tools" folder of the package.
+
+COLMAP 4.2.1  - https://colmap.github.io - BSD 3-Clause style license
+  Copyright (c) 2023, ETH Zurich and UNC Chapel Hill. Source: https://github.com/colmap/colmap
+  The COLMAP binaries bundle third-party libraries (Qt, Ceres, Boost, FLANN, SQLite, ...)
+  under their own licenses; see the files shipped inside tools\colmap.
+
+OpenMVS 2.4.0 - https://github.com/cdcseacave/openMVS - GNU Affero General Public License v3.0
+  The complete corresponding source code is available at
+  https://github.com/cdcseacave/openMVS/tree/v2.4.0
+  Render3D only executes the unmodified OpenMVS programs (InterfaceCOLMAP, DensifyPointCloud,
+  ReconstructMesh, RefineMesh, TextureMesh).
+
+Python runtime and libraries bundled in Render3D:
+  Python 3.12               - PSF License
+  Qt 6 / PySide6 (Qt for Python) - GNU LGPL v3 (dynamically linked; Qt DLLs can be replaced)
+  NumPy                     - BSD 3-Clause
+  Pillow                    - MIT-CMU (HPND)
+  pillow-heif / libheif     - BSD 3-Clause / LGPL v3
+  ONNX Runtime              - MIT
+  psutil                    - BSD 3-Clause
+  py7zr                     - LGPL v2.1+
+  truststore                - MIT (HTTPS verification with the Windows certificate store)
+  certifi                   - MPL 2.0 (Mozilla CA bundle, fallback)
+  Microsoft Visual C++ Runtime DLLs (_internal\vcrt, redist\vc_redist.x64.exe if present)
+                            - Microsoft redistributable files (Visual Studio license terms,
+                              https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files)
+
+Background removal models (downloaded on first use from the rembg v0.0.0 release,
+https://github.com/danielgatis/rembg, MIT):
+  ISNet (DIS)               - Apache License 2.0 - https://github.com/xuebinqin/DIS
+  U-2-Net / U-2-Netp        - Apache License 2.0 - https://github.com/xuebinqin/U-2-Net

@@ -1,0 +1,12 @@
+# Tự chuẩn hóa xuống dòng cho tệp văn bản; script Windows giữ CRLF.
+* text=auto
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.iss text eol=crlf
+*.spec text eol=crlf
+
+# Nhị phân
+*.jpg binary
+*.png binary
+*.ico binary
+*.zip binary

@@ -1,0 +1,10 @@
+# Thư viện chạy Render3D (Windows, Python 3.12)
+PySide6_Essentials==6.12.1
+numpy==2.5.5
+pillow==13.0.0
+pillow_heif==1.9.0
+onnxruntime==1.32.0
+psutil==7.2.2
+py7zr==1.1.4
+truststore==0.10.5
+certifi==2026.11.20
